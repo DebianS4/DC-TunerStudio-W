@@ -3,7 +3,7 @@
   "name": "DC-Tuner Studio",
   "icons": [
     {
-      "src": "favicon.svg",
+      "src": "icon.svg",
       "type": "image/svg+xml",
       "sizes": "any"
     },
